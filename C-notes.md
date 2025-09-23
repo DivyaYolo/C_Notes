@@ -30,3 +30,52 @@ string answer = get_string("What is your name?);
 
 printf("Hello, %s", get_string("What is your name?")); (works, correct for a single output but badly designed)
 
+ARGUMENTS - > FUNCTIONS - > RETURN VALUE
+
+THE ENTRANCE/GOTO/ENTRANCE OF THE PROGRAM
+int main(void)
+{
+
+}
+
+- libraries are set of functionalities to be used
+- headerfiles are used to include them in a program
+
+LINUX COMMANDS
+- cd - change directory
+- ls - list
+- mkdir - make directory
+- rmdir - remove directory
+- cp - copy
+- mv - move or rename
+- code name.c - opens a new file, created file or directory
+- cd .. - previous directory
+- cd ../.. - goes to default folder
+- ctrl + l - clear
+
+TYPES 
+- bool
+- int
+- long
+- float
+- char
+- string
+- double
+
+FORMAT CODES
+- %d - integer
+- %c - char
+- %f - float, double
+- %li - long integer
+- %s - string
+
+OPERATORS
+- +
+- -
+- *
+- /
+- %
+
+ VARIABLES ,SYNTACTIC SUGAR
+- int counter += 0; or counter++;
+- a datatype, variable, assignment, operator and value
