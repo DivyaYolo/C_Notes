@@ -22,3 +22,11 @@ GUI - CLI
 
 RETURN VALUES AND VARIABLES
 
+string answer = get_string("What is your name?);
+- string = datatype
+- answer = assignment - assigned a value - copying the value to the right.
+- get_string - takes input
+- string - a word or set of words or a phrase
+
+printf("Hello, %s", get_string("What is your name?")); (works, correct for a single output but badly designed)
+
