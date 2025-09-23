@@ -78,4 +78,4 @@ OPERATORS
 
  VARIABLES ,SYNTACTIC SUGAR
 - int counter += 0; or counter++;
-- a datatype, variable, assignment, operator and value
+- a datatype, variable, assignment, operator and value.
