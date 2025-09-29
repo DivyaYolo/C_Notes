@@ -49,7 +49,7 @@ LINUX COMMANDS
 - cp - copy
 - mv - move or rename
 - code name.c - opens a new file, created file or directory
-- cd .. - previous directory
+- cd .. - previous directory aka parent directory
 - cd ../.. - goes to default folder
 - ctrl + l - clear
 
@@ -79,3 +79,5 @@ OPERATORS
  VARIABLES ,SYNTACTIC SUGAR
 - int counter += 0; or counter++;
 - a datatype, variable, assignment, operator and value.
+
+- the thing inside quotes is just english
